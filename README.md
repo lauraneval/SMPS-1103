@@ -66,8 +66,8 @@ YOUTUBE_API_KEY=your_api_key
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/your-username/your-repo.git
-cd your-repo
+git clone https://github.com/lauraneval/SMPS-1103.git
+cd SMPS-1103 (root file)
 pip install -r requirements.txt
 ```
 
