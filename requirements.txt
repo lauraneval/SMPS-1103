@@ -1,0 +1,9 @@
+twikit
+selenium==4.18.1
+webdriver-manager
+google-api-python-client
+google-play-scraper
+pandas
+openpyxl
+nest_asyncio
+python-dotenv
