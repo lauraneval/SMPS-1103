@@ -73,11 +73,7 @@ pip install -r requirements.txt
 
 ### 2. Configure credentials
 
-Copy the example env file and fill in your values:
-
-```bash
-cp .env.example .env
-```
+Make env file as shown in the examples above and fill in your values.
 
 ### 3. Run a scraper
 
