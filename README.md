@@ -218,7 +218,6 @@ The Excel file includes multiple sheets (e.g. All / Positive / Negative for Play
 ├── youtube_scraper.ipynb
 ├── playstore_scraper.ipynb
 ├── .env               # credentials — NOT committed
-├── .env.example       # template for credentials
 ├── .gitignore
 ├── requirements.txt
 └── README.md
